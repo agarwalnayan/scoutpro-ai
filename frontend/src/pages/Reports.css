@@ -1,0 +1,149 @@
+.reports {
+  max-width: 1200px;
+}
+
+.reports-filter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  color: var(--color-text-secondary);
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-tabs button {
+  padding: 8px 16px;
+  border: 1px solid var(--color-border-primary);
+  border-radius: 20px;
+  background: var(--color-background-primary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-tabs button.active,
+.filter-tabs button:hover {
+  background: var(--color-background-info);
+  border-color: var(--color-border-info);
+  color: var(--color-text-info);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px;
+  background: var(--color-background-primary);
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-border-tertiary);
+}
+
+.empty-icon {
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+}
+
+.reports-table-container {
+  overflow-x: auto;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border-tertiary);
+}
+
+.reports-table th {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.5px;
+}
+
+.reports-table tr:hover {
+  background: var(--color-background-secondary);
+}
+
+.report-player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-background-info);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.player-name {
+  font-weight: 500;
+}
+
+.rating-pill {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.rating-pill.high {
+  background: var(--color-background-success);
+  color: var(--color-text-success);
+}
+
+.rating-pill.medium {
+  background: var(--color-background-info);
+  color: var(--color-text-info);
+}
+
+.rating-pill.low {
+  background: var(--color-background-warning);
+  color: var(--color-text-warning);
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  padding: 8px;
+  border-radius: var(--border-radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-btn.view {
+  background: var(--color-background-info);
+  color: var(--color-text-info);
+}
+
+.action-btn.view:hover {
+  background: var(--color-border-info);
+}
+
+.action-btn.delete {
+  background: var(--color-background-danger);
+  color: var(--color-text-danger);
+}
+
+.action-btn.delete:hover {
+  background: #ffcdd2;
+}

@@ -1,0 +1,81 @@
+.report-detail {
+  max-width: 900px;
+}
+
+.report-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-danger {
+  background: var(--color-background-danger);
+  color: var(--color-text-danger);
+  border: 1px solid #ffcdd2;
+}
+
+.btn-danger:hover {
+  background: #ffcdd2;
+}
+
+.report-meta {
+  display: flex;
+  gap: 40px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.meta-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-value {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.meta-value.status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.meta-value.status.completed {
+  background: var(--color-background-success);
+  color: var(--color-text-success);
+}
+
+.meta-value.status.pending {
+  background: var(--color-background-warning);
+  color: var(--color-text-warning);
+}
+
+.meta-value.status.analyzing {
+  background: var(--color-background-info);
+  color: var(--color-text-info);
+}
+
+.error-state {
+  text-align: center;
+  padding: 80px;
+}
+
+.error-state h2 {
+  margin-bottom: 24px;
+}
